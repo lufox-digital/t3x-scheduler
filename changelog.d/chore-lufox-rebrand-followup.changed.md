@@ -1,1 +1,0 @@
-- The `@author` and `@see` lines in the file headers of test fixtures name Lufox Digital GmbH and `lufox.de`.
