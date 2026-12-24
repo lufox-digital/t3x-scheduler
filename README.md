@@ -83,3 +83,7 @@ Checks that the workflows in `.github/workflows/` run on pull requests:
 - `.github/workflows/check-template-drift.yml`: Template drift fails when a file governed by the `typo3-extension` template of `lufox-digital/.github` differs from it; `.github/template.yaml` records the template and the intentional drift (`ci.yml` and `release.yml`).
 
 The reusable workflows also run helper jobs that decide which of their jobs apply, for example `Preflight (event gate)`, `Detect Documentation` and CodeQL's `Prepare languages`.
+
+## Lufox icon and trademarks
+
+The Lufox icon at `Resources/Public/Icons/Extension.svg` is distributed under the license of the extension, GPL-3.0-or-later. Lufox and its logo are trademarks of Lufox Digital GmbH; the license grants no trademark rights.
