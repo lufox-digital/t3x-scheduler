@@ -39,7 +39,7 @@ class SelectField extends AbstractField
      *
      * @return SelectField
      */
-    public function setOptions(array $options): SelectField
+    public function setOptions(array $options): self
     {
         $this->options = $options;
 
