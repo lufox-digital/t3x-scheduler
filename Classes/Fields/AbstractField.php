@@ -128,7 +128,7 @@ abstract class AbstractField
      *
      * @return AbstractField
      */
-    public function setValue(float|array|bool|int|string|object|null $value): AbstractField
+    public function setValue(float|array|bool|int|string|object|null $value): self
     {
         $this->value = $value;
 
@@ -176,7 +176,7 @@ abstract class AbstractField
      *
      * @return AbstractField
      */
-    public function setDescription(string $description): AbstractField
+    public function setDescription(string $description): self
     {
         $this->description = $description;
 
